@@ -34,12 +34,12 @@ spec:
           # by checking that the main.py process is still running.
           livenessProbe:
             exec:
-              command: ["pgrep", "-f", "main.py"]
+              command: ["sh", "-c", "test $(( $(date +%s) - $(cat /tmp/worker_alive | cut -d. -f1) )) -lt 30"]
             initialDelaySeconds: 10
             periodSeconds: 20
           readinessProbe:
             exec:
-              command: ["pgrep", "-f", "main.py"]
+              command: ["test", "-f", "/tmp/worker_alive"]
             initialDelaySeconds: 5
             periodSeconds: 15
 ---
