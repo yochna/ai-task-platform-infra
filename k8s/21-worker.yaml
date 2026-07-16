@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: worker
-          image: yochna/ai-task-platform-worker:942ac12
+          image: yochna/ai-task-platform-worker:be57c11
           envFrom:
             - configMapRef:
                 name: app-config
