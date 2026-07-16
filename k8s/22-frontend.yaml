@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: yochna/ai-task-platform-frontend:942ac12
+          image: yochna/ai-task-platform-frontend:be57c11
           ports:
             - containerPort: 8080
           resources:

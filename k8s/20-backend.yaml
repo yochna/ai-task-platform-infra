@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: yochna/ai-task-platform-backend:942ac12
+          image: yochna/ai-task-platform-backend:be57c11
           ports:
             - containerPort: 5000
           envFrom:
